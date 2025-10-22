@@ -1,0 +1,39 @@
+.city-list-bg{
+	border-radius:10px;
+	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+	.cityname{
+		color:$secondary_color !important;
+		@media screen and (max-width:991px){
+			font-size: 14px !important;
+			line-height: 20px !important;
+		}
+		&:hover{
+			color:$primary_color !important;
+			text-decoration: underline !important;
+		}
+	}
+
+	ul{
+		columns: 2;
+		-webkit-columns: 2;
+		-moz-columns: 2;
+		@media screen and (min-width: 992px){
+			columns: 3;
+		-webkit-columns: 3;
+		-moz-columns: 3;
+		}
+	}
+
+	ul li {
+		padding-left: 10px;
+		padding-bottom: 10px;
+		&:before{
+			left: 2px;
+			top: 14px;
+			width: 4px;
+			height: 4px;
+			background-color: $true_black;
+		}
+	}
+}

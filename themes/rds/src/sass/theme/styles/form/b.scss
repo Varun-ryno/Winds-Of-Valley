@@ -1,0 +1,418 @@
+.var-c-sidebar{
+
+	.border_form.bg_form .floating_labels_wrapper {
+		max-width: 318px;
+	}
+	.border_form.bg_form .floating_labels_wrapper .floating_labels label{
+		margin-top: 17px !important;
+	}
+	.border_form.bg_form .floating_labels_wrapper .floating_labels label.float_label{
+		margin-top: 0px !important;
+		font-size: 9px !important;
+	}
+
+	.form-border{
+		border-radius: 10px !important;
+	}
+
+	.gform_legacy_markup_wrapper .gfield_required {
+		color: $true_black !important;
+	}
+
+	.gform_wrapper ul li.gfield .large, 
+	.gform_wrapper ul li.gfield .medium {
+		width: 100% !important;
+		background-color: $true_white;
+		color:$true_black;
+		border-radius: 6px;
+		border: 1px solid #898989 !important;
+		margin-top: 0px !important;
+	}
+
+	.border_form.bg_form .gform_wrapper ul li.gfield .large, 
+	.border_form.bg_form .gform_wrapper ul li.gfield .medium{
+		width: 100% !important;
+		background-color: $true_white !important;
+		color:$true_black !important;
+		border-radius: 6px;
+		border: 1px solid #898989 !important;
+		margin-top: 0px !important;
+		padding: 15px 10px 15px !important;
+	}
+
+	.border_form .floating_labels_wrapper .floating_labels .gfield_checkbox label{
+		color:$true_black !important;
+	}
+
+	@media(max-width:599px){
+		
+		.gform_wrapper{
+			ul{
+				li.gfield.gf_right_half {
+					width: 100% !important;
+					display: inline-block;
+					text-align: left;
+					padding-left: 0px !important;
+				}
+			}
+		}
+	}
+
+	.gform_wrapper ul li.gfield .ginput_container_select:after {
+		border-color: $secondary_color !important;
+		right: 15px !important;
+	}
+
+	.gform_wrapper ul li.gfield{
+		padding-bottom: 0px !important;
+	}
+
+	.gform_wrapper ul li.gfield .ginput_container_select:after {
+		z-index: 10 !important;
+	}
+
+	.border_form .gform_wrapper ul li.gfield .ginput_container_select select option {
+		background-color:$true_white !important;
+	}
+
+	.border_form .gform_wrapper .ginput_container_checkbox .gfield_checkbox .gchoice .gfield-choice-input {
+		-webkit-appearance: none;
+		background-color: $true_black !important;
+		border: 1px solid $true_black !important;
+	}
+
+	.border_form .gform_wrapper ul.gfield_checkbox .gchoice .gfield-choice-input:checked:after {
+		border-bottom: 1px solid $true_white !important;
+		border-right: 1px solid $true_white !important;
+	}
+
+	.gform_legacy_markup_wrapper label.gfield_label, 
+	.gform_legacy_markup_wrapper legend.gfield_label{
+		font-weight: 600 !important;
+		color:$true_black !important;
+		margin-top: 17px !important;
+		font-size: 16px !important;
+		text-transform: capitalize !important;
+
+	}
+
+	.sidebar .border_form .floating_labels_wrapper .floating_labels .gfield_checkbox label {
+		font-size: 16px !important;
+	}
+
+	textarea{
+		border:none !important;
+	}
+
+	.gform_legacy_markup_wrapper .field_description_below .gfield_description{
+		font-size: 18px !important;
+		line-height: 30px !important;
+		padding-top: 0px;
+	}
+
+	.gform_legacy_markup_wrapper .validation_message{
+		font-size: 12px !important;
+	}
+
+	.gform_wrapper ul li.gfield.gfield_error label{
+		font-size: inherit !important;
+		font-weight: inherit !important;
+		color: $secondary_color !important;
+		margin-top: -1px !important;
+	}
+}
+
+.request-form-c{
+
+	.gform_legacy_markup_wrapper .gfield_required {
+		color: $true_black !important;
+	}
+	.banner-form .floating_labels_wrapper .floating_labels label.float_label{
+		margin-top: -3px !important;
+		font-size: 9px !important;
+	}
+	&:after{
+		@media screen and (min-width: 992px){
+			content: "";
+			left: 0;
+			bottom: 0;
+			width: 100%;
+			height: 400px;
+			position: absolute;
+			z-index: 1;
+			background-color: $secondary_color !important;
+		}
+	}
+	.elementor-requestformA{
+		@media screen and (min-width: 992px){
+			border-radius: 10px;
+			z-index: 2;
+		}
+	}
+
+	.banner-form .gform_wrapper ul li.gfield .large, 
+	.banner-form .gform_wrapper ul li.gfield .medium {
+		width: 100% !important;
+		background-color: $true_white;
+		color:$true_black;
+		border-radius: 6px;
+		border: 1px solid #898989 !important;
+		margin-top: 0px !important;
+		font-size: 16px !important;
+	}
+
+	.ginput_container_textarea,.ginput_container_select{
+		margin-top: 0 !important;
+	}
+
+	.banner-form .floating_labels_wrapper .floating_labels .gfield_checkbox label{
+		color:$true_black !important;
+	}
+
+	.banner-form .gform_wrapper .ginput_container_checkbox .gfield_checkbox .gchoice .gfield-choice-input {
+		-webkit-appearance: none;
+		background-color: $true_black !important;
+		border: 1px solid $true_black !important;
+	}
+
+	.banner-form .gform_wrapper ul.gfield_checkbox .gchoice .gfield-choice-input:checked:after {
+		border-bottom: 1px solid $true_white !important;
+		border-right: 1px solid $true_white !important;
+	}
+
+	@media(max-width:599px){
+		.banner-form {
+			.gform_wrapper{
+				ul{
+					li.gfield.gf_right_half {
+						width: 100% !important;
+						display: inline-block;
+						text-align: left;
+						padding-left: 0px !important;
+					}
+				}
+				ul.gfield_checkbox {
+					margin-top: 3rem !important;
+				}
+			}
+		}  
+	}
+	
+
+	.banner-form .gform_wrapper ul li.gfield .ginput_container_select:after {
+		border-color: $secondary_color !important;
+		right: 15px !important;
+	}
+
+	.banner-form .gform_wrapper ul li.gfield{
+		padding-bottom: 18px !important;
+	}
+
+	.banner-form .gform_wrapper ul li.gfield .ginput_container_select:after {
+		z-index: 10 !important;
+	}
+
+	.banner-form .gform_wrapper ul li.gfield .ginput_container_select select option {
+		background-color:$true_white !important;
+	}
+
+	.gform_legacy_markup_wrapper label.gfield_label, 
+	.gform_legacy_markup_wrapper legend.gfield_label{
+		font-weight: 600 !important;
+		color: $true_black !important;
+		text-transform: capitalize !important;
+		font-family: $default_font_family !important;
+		font-size: 16px !important;
+		line-height: 30px !important; 
+		margin-top: 12px !important; 
+		
+	}
+	.mw_134{
+		min-width: 134px !important;
+	}
+	.min_h_56{
+		min-height: 56px !important;
+	}
+
+	textarea{
+		border: 1px solid #898989 !important;
+		border-radius: 6px !important;
+		padding-top: 15px !important;
+		min-height: 130px;
+	}
+
+	.banner-form .gform_legacy_markup_wrapper .field_description_below .gfield_description{
+		font-size: 18px !important;
+		line-height: 30px !important;
+		padding-top: 0px;
+	}
+
+	.banner-form .gform_legacy_markup_wrapper .validation_message{
+		font-size: 12px !important;
+	}
+
+
+	.banner-form .gform_wrapper ul li.gfield.gfield_error label{
+		font-size: inherit !important;
+		font-weight: inherit !important;
+		color: $true_black !important;
+		margin-top: -1px !important;
+	}
+}
+
+.finance_page_form{
+	.request-form-c{
+		&:after{
+			display: none !important;
+		}
+		.banner-form{
+			.gform_wrapper{
+				ul{
+					li.gfield {
+						&:last-child{
+							padding-bottom: 0 !important;
+						}
+					}
+					ul.gfield_checkbox {
+				        margin-top: 0 !important;
+				    }
+				}
+			}
+		}
+	}
+}
+
+
+.contact-form-hs{
+
+	.gform_legacy_markup_wrapper .gfield_required {
+		color: $true_black !important;
+	}
+
+	.floating_labels_wrapper .floating_labels label.float_label{
+		margin-top: -3px !important;
+		font-size: 9px !important;
+	}
+
+	.elementor-requestformA{
+		@media screen and (min-width: 992px){
+			border-radius: 10px;
+			z-index: 2;
+		}
+	}
+
+	.gform_wrapper ul li.gfield .large, 
+	.gform_wrapper ul li.gfield .medium {
+		width: 100% !important;
+		background-color: $true_white;
+		color:$true_black !important;
+		border-radius: 6px;
+		border: 1px solid #898989 !important;
+		margin-top: 0px !important;
+		font-size: 16px !important;
+	}
+
+	.ginput_container_textarea,.ginput_container_select{
+		margin-top: 0 !important;
+	}
+
+	.floating_labels_wrapper .floating_labels .gfield_checkbox label{
+		color:$true_black !important;
+	}
+
+	.gform_wrapper .ginput_container_checkbox .gfield_checkbox .gchoice .gfield-choice-input {
+		-webkit-appearance: none;
+		background-color: $true_black !important;
+		border: 1px solid $true_black !important;
+	}
+
+	.gform_wrapper ul.gfield_checkbox .gchoice .gfield-choice-input:checked:after {
+		border-bottom: 1px solid $true_white !important;
+		border-right: 1px solid $true_white !important;
+	}
+
+	@media(max-width:599px){
+		.gform_wrapper{
+			ul{
+				li.gfield.gf_right_half {
+					width: 100% !important;
+					display: inline-block;
+					text-align: left;
+					padding-left: 0px !important;
+				}
+			}
+			ul.gfield_checkbox {
+				margin-top: 3rem !important;
+			}
+		}
+	}
+	
+
+	.gform_wrapper ul li.gfield .ginput_container_select:after {
+		border-color: $secondary_color !important;
+		right: 15px !important;
+	}
+
+	.gform_wrapper ul li.gfield{
+		padding-bottom: 18px !important;
+	}
+
+	.gform_wrapper ul li.gfield .ginput_container_select:after {
+		z-index: 10 !important;
+	}
+
+	.gform_wrapper ul li.gfield .ginput_container_select select option {
+		background-color:$true_white !important;
+	}
+
+	.gform_legacy_markup_wrapper label.gfield_label, 
+	.gform_legacy_markup_wrapper legend.gfield_label{
+		font-weight: 600 !important;
+		color: $true_black !important;
+		text-transform: capitalize !important;
+		font-family: $default_font_family !important;
+		font-size: 16px !important;
+		line-height: 30px !important; 
+		margin-top: 12px !important; 
+		
+	}
+	.mw_134{
+		min-width: 134px !important;
+	}
+	.min_h_56{
+		min-height: 56px !important;
+	}
+
+	textarea{
+		border: 1px solid #898989 !important;
+		border-radius: 6px !important;
+		padding-top: 15px !important;
+		min-height: 130px;
+	}
+
+	.gform_legacy_markup_wrapper .field_description_below .gfield_description{
+		font-size: 18px !important;
+		line-height: 30px !important;
+		padding-top: 0px;
+	}
+
+	.gform_legacy_markup_wrapper .validation_message{
+		font-size: 12px !important;
+	}
+
+
+	.gform_wrapper ul li.gfield.gfield_error label{
+		font-size: inherit !important;
+		font-weight: inherit !important;
+		color: $true_black !important;
+		margin-top: -1px !important;
+	}
+
+	.schedule_service_form .gform_wrapper .top_label li.preffered_time ul.gfield_radio {
+		margin-top: 16px !important;
+	}
+
+	.schedule_service_form .floating_labels_wrapper .floating_labels .ginput_container_radio .gchoice label {
+		color: $true_black !important;
+	}
+}

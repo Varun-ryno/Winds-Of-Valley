@@ -1,0 +1,36 @@
+.footer-d{
+
+    .footer_copyright_links ,.footer_call_hover {
+        &:hover{
+            text-decoration: underline !important;
+            color:$true_white !important;
+        }
+    }
+
+    .footer_links a{
+        &:hover{
+            text-decoration: underline !important;
+            color:$true_white !important;
+        }
+    }
+
+    .footer_custom_link{
+        font-size: 16px !important;
+        line-height: 25px !important;
+        a{
+            font-size: 16px !important;
+            line-height: 25px !important;
+        }
+    }
+
+    .footer_copyright_bar .footer_custom_link {
+        font-size: 16px !important;
+        line-height: 25px !important;
+    }
+
+    .footer_copyright_bar .footer_custom_link a{
+        font-size: 16px !important;
+        line-height: 25px !important;
+    }
+
+}

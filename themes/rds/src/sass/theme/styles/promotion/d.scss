@@ -1,0 +1,65 @@
+.coupons-shadow{
+	box-shadow: 0px 3px 20px rgba(0, 0, 0, 0.2) ;
+}
+
+.coupons-title-var-d{
+	color: #003049 !important;
+}
+
+.coupons-border-sidebar{
+	border: 1px solid $tertiary_color;
+}
+
+.coupons-border-top{
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+}
+
+.coupons-border-bottom{
+	border-bottom-left-radius: 10px;
+	border-bottom-right-radius: 10px;
+}
+
+.coupon-subtitle{
+	letter-spacing: 1.8px;
+}
+
+.reedem-btn{
+	border-radius:25px !important;
+	text-align: center !important;
+	min-width: 150px !important;
+	min-height: 40px !important;
+	@media screen and (max-width:991px){
+		font-size: 15px !important;
+		line-height: 16px !important;
+		padding: 10px 18px !important;
+		border-radius:25px !important;
+		margin: auto !important;
+	}
+	&:hover{
+		text-decoration: none !important;
+	}
+}
+
+.promotion_nav_next_d{
+	right: -6px !important;
+}
+
+.promotion_nav_prev_d{
+	left: 0px !important;
+}
+
+.more-info-text{
+	color:#676767 !important;
+}
+
+.promotion-d{
+
+	@media screen and (max-width: 767px) {
+		.elementor-popupform .gform_wrapper ul li.gfield.gf_right_half { 
+			padding-left: 0px !important;
+			min-width: 100% !important;
+			padding-right: 0 !important;
+		}
+	}
+}

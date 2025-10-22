@@ -1,0 +1,22 @@
+.services-b-bg{
+	background-image: url(../img/services/services-bg.png);
+	background-image: -webkit-image-set(url("../img/services/services-bg@2x.png") 2x),
+	-webkit-image-set(url("../img/services/services-bg@3x.png") 3x);
+	background-repeat: no-repeat !important;
+	background-size: cover !important;
+}
+
+.border-rounded-10{
+	border-radius: 10px;
+}
+
+.min_h-317{
+	min-height: 317px;
+}
+
+.services-b-shadow{
+	box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+	@media screen and (min-width: 991px) {
+		box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.2) ;
+	}
+}

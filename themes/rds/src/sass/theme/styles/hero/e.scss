@@ -1,0 +1,23 @@
+@media only screen and (min-width: 1025px) {
+	.elementor-element-da2223a .home-banner{
+		background-position: top !important;
+	}
+}
+
+.home_form_e{
+	border-radius: 10px;
+	.select-btn{
+		border-radius: 10px;
+		min-width: 306px;
+		min-height: 56px;
+		&:after{
+			display: none !important;
+		}
+		&:hover{
+			border-radius: 10px;
+		}
+	}
+	.select-btn-drp{
+		border-bottom:1px solid $quaternary_color;
+	}
+}
